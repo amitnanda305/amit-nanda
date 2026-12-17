@@ -9,7 +9,12 @@ const GTM_ID = import.meta.env.VITE_GTM_ID as string | undefined;
 /** Injects Google Tag Manager dynamically when VITE_GTM_ID is configured. */
 export function initGtm(): void {
   if (!GTM_ID || typeof document === 'undefined') return;
-  if (document.getElementById('gtm-loader')) return;
+  if (
+    document.getElementById('gtm-loader') ||
+    document.querySelector('script[src*="googletagmanager.com/gtm.js"]')
+  ) {
+    return;
+  }
 
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
