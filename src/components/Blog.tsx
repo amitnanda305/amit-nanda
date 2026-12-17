@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight, BookOpen, Calendar, Clock, Sparkles } from 'lucide-react';
 import { BLOG_POSTS, BlogCategory } from '../data/blogData';
+import { trackEvent } from '../utils/analytics';
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 
@@ -129,6 +130,12 @@ const Blog: React.FC = () => {
                         href={`/blog/${post.slug}`}
                         target="_blank"
                         rel="noopener noreferrer"
+                        onClick={() =>
+                          trackEvent('blog_article_click', {
+                            article_slug: post.slug,
+                            article_category: post.category,
+                          })
+                        }
                         className="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-300 group-hover:translate-x-1 transition-transform duration-300"
                       >
                         <span>Read Article</span>

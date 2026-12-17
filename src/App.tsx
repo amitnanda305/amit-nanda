@@ -12,6 +12,7 @@ import ScrollProgress from './components/ScrollProgress';
 import Skills from './components/Skills';
 import TechMarquee from './components/TechMarquee';
 import { BLOG_POSTS } from './data/blogData';
+import { initGtm, trackEvent } from './utils/analytics';
 
 function getSlugFromPath(pathname: string): string | null {
   const match = pathname.match(/^\/blog\/([^/]+)\/?$/);
@@ -32,6 +33,17 @@ const App: React.FC = () => {
       root.classList.remove('dark');
     }
   }, [isDark]);
+
+  useEffect(() => {
+    initGtm();
+  }, []);
+
+  useEffect(() => {
+    trackEvent('virtual_pageview', {
+      page_path: window.location.pathname,
+      page_title: document.title,
+    });
+  }, [activeSlug]);
 
   useEffect(() => {
     const onPopState = () => {

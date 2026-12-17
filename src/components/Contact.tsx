@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Check, Copy, Mail, MapPin, Phone, Send, Sparkles } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
+import { trackEvent } from '../utils/analytics';
 import Reveal from './Reveal';
 import SectionHeading from './SectionHeading';
 
@@ -45,6 +46,7 @@ const Contact: React.FC = () => {
       });
 
       if (response.ok) {
+        trackEvent('contact_form_submit', { status: 'success' });
         setFeedback({ ok: true, text: 'Message sent! Amit will get back to you soon.' });
         setFormData({ name: '', email: '', subject: '', message: '' });
       } else {
