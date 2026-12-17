@@ -1,0 +1,194 @@
+[
+  {
+    "id": "jkd-enterprises",
+    "title": "JKD Enterprises",
+    "category": "E-Commerce & B2B",
+    "description": "India's B2B wholesale cleaning products supplier platform featuring a structured bulk product catalog, eco-friendly product showcase, and streamlined wholesale inquiry flows.",
+    "image": "/data/projects/jkd.jpg",
+    "highlights": [
+      "Custom WordPress B2B product catalog architecture",
+      "Clean wholesale inquiry & category navigation",
+      "Mobile-responsive layout & fast page load speed"
+    ],
+    "tags": ["WordPress", "ACF Pro", "B2B Catalog", "SEO"],
+    "liveLink": "https://jkdenterprises.in/",
+    "mockup": "jkd"
+  },
+  {
+    "id": "arclight-painting",
+    "title": "Arclight Painting",
+    "category": "Business & Services",
+    "description": "Conversion-focused website for a 4.9★ rated residential and commercial house painting company in Bothell, WA with trust reviews and instant estimate requests.",
+    "image": "/data/projects/arclight.jpg",
+    "highlights": [
+      "High-converting local service landing pages",
+      "Review proof integration & free estimate CTA flow",
+      "Local SEO structure tuned for Bothell, WA"
+    ],
+    "tags": ["WordPress", "Elementor", "Local SEO", "Lead Gen"],
+    "liveLink": "https://arclightpainting.com/",
+    "mockup": "arclight"
+  },
+  {
+    "id": "host-my-property",
+    "title": "Host My Property",
+    "category": "Business & Services",
+    "description": "Airbnb and short-let property management website in Bath, UK showcasing end-to-end hosting services, homeowner ROI benefits, and consultation booking.",
+    "image": "/data/projects/hostmyproperty.jpg",
+    "highlights": [
+      "Editorial hospitality layout tailored to UK landlords",
+      "Service tier breakdown & host onboarding forms",
+      "Clean mobile-first responsive templates"
+    ],
+    "tags": ["WordPress", "Custom Theme", "ACF", "Responsive UI"],
+    "liveLink": "https://www.hostmyproperty.co.uk/",
+    "mockup": "hostmyproperty"
+  },
+  {
+    "id": "fitnex-solutions",
+    "title": "Fitnex Solutions",
+    "category": "SaaS & Tech",
+    "description": "Custom fitness and gym app development company platform highlighting workout tracking features, trainer tools, and interactive product demos.",
+    "image": "/data/projects/fitnex.jpg",
+    "highlights": [
+      "Dynamic feature showcase for fitness & gym apps",
+      "Smooth scroll interactions & lead capture funnels",
+      "SEO-structured service & solution pages"
+    ],
+    "tags": ["WordPress", "Elementor", "UI/UX", "JavaScript"],
+    "liveLink": "https://fitnexsolutions.com/",
+    "mockup": "fitnex"
+  },
+  {
+    "id": "fittingo-hardware",
+    "title": "Fittingo Hardware",
+    "category": "E-Commerce & B2B",
+    "description": "Architectural hardware fittings brand site showcasing premium door handles, cabinet fittings, and modern interior solutions with clean catalog browsing.",
+    "image": "/data/projects/fittingo.jpg",
+    "highlights": [
+      "Visual product showcase for architectural fittings",
+      "Structured category filtering & dealer inquiries",
+      "Image-optimized gallery for crisp Core Web Vitals"
+    ],
+    "tags": ["WordPress", "Catalog", "ACF Pro", "Speed Optimization"],
+    "liveLink": "https://fittingohardware.com/",
+    "mockup": "fittingo"
+  },
+  {
+    "id": "aruba-beach-buddy",
+    "title": "Aruba Beach Buddy",
+    "category": "E-Commerce & B2B",
+    "description": "Tourism and beach gear rental website in Aruba letting travelers reserve chairs, coolers, and umbrellas effortlessly with a sunny, conversion-ready booking flow.",
+    "image": "/data/projects/aruba.jpg",
+    "highlights": [
+      "Rental booking & equipment package showcase",
+      "Vibrant responsive layout optimized for mobile tourists",
+      "Fast checkout/reservation user journey"
+    ],
+    "tags": ["WordPress", "WooCommerce", "Booking UI", "Mobile-First"],
+    "liveLink": "https://arubabeachbuddy.com/",
+    "mockup": "aruba"
+  },
+  {
+    "id": "naya-and-bo",
+    "title": "Naya & Bo",
+    "category": "Healthcare & Care",
+    "description": "Multilingual pet health and holistic veterinary support platform centralizing pet health histories, daily wellness guidance, and veterinary care access.",
+    "image": "/data/projects/nayabo.jpg",
+    "highlights": [
+      "Multilingual WordPress architecture (/en/ support)",
+      "Clean wellness resource & pet care navigation",
+      "Accessible, warm visual storytelling"
+    ],
+    "tags": ["WordPress", "Multilingual", "Gutenberg", "ACF"],
+    "liveLink": "https://naya-bo.com/en/home/",
+    "mockup": "nayabo"
+  },
+  {
+    "id": "work360-xcelable",
+    "title": "Work360 by Xcelable",
+    "category": "SaaS & Tech",
+    "description": "Enterprise workforce readiness and workplace safety platform helping organizations identify risk earlier, monitor employee wellbeing, and boost operational safety.",
+    "image": "/data/projects/xcelable.jpg",
+    "highlights": [
+      "Enterprise B2B SaaS positioning & demo funnels",
+      "Modular ACF blocks for case studies & metrics",
+      "High-speed semantic markup for B2B search"
+    ],
+    "tags": ["WordPress", "ACF Pro", "SaaS UI", "Technical SEO"],
+    "liveLink": "https://xcelable.com/",
+    "mockup": "xcelable"
+  },
+  {
+    "id": "sharepoint-analytics",
+    "title": "SharePoint Intranet Analytics",
+    "category": "SaaS & Tech",
+    "description": "Enterprise analytics product website showcasing Microsoft SharePoint intranet usage tracking, employee engagement metrics, and page performance reporting.",
+    "image": "/data/projects/sharepoint.jpg",
+    "highlights": [
+      "Clear product feature breakdowns & data visuals",
+      "Enterprise trial & demo request conversion flow",
+      "SEO-optimized product & comparison landing pages"
+    ],
+    "tags": ["WordPress", "B2B SaaS", "Custom CSS", "SEO"],
+    "liveLink": "https://sharepointintranetanalytics.com/",
+    "mockup": "sharepoint"
+  },
+  {
+    "id": "ngage-intelligence",
+    "title": "NGAGE Intelligence",
+    "category": "SaaS & Tech",
+    "description": "Digital workplace intelligence platform covering SharePoint, Microsoft Teams, and Copilot adoption analytics with executive KPI storytelling.",
+    "image": "/data/projects/ngage.jpg",
+    "highlights": [
+      "Modern SaaS UI for Microsoft 365 & Copilot analytics",
+      "Custom modular sections & interactive feature tabs",
+      "Fast asset delivery & responsive grid system"
+    ],
+    "tags": ["WordPress", "Elementor", "SaaS", "Performance"],
+    "liveLink": "https://www.ngageintelligence.com/",
+    "mockup": "ngage"
+  },
+  {
+    "id": "golden-pathways",
+    "title": "Golden Pathways",
+    "category": "Healthcare & Care",
+    "description": "Senior living placement and care advisory website serving Pasadena, LA, and Southern California families seeking assisted living, memory care, and in-home support.",
+    "highlights": [
+      "Compassionate, easy-to-navigate care directory",
+      "Local Southern California SEO landing pages",
+      "Accessible typography & mobile consultation CTAs"
+    ],
+    "tags": ["WordPress", "Local SEO", "Accessibility", "Lead Gen"],
+    "liveLink": "https://goldenpathways.com/",
+    "mockup": "care-advisory"
+  },
+  {
+    "id": "ca-smith-law",
+    "title": "C.A. Smith Law Office",
+    "category": "Business & Services",
+    "description": "Authoritative personal injury law firm website in Cleveland designed for trust, clear practice area navigation, and fast free case consultation inquiries.",
+    "highlights": [
+      "Structured legal practice area & attorney pages",
+      "Trust-centered typography & consultation lead forms",
+      "Local legal SEO schema & clean mobile UX"
+    ],
+    "tags": ["WordPress", "Legal SEO", "Custom Layout", "Lead Gen"],
+    "liveLink": "https://casmithlawoffice.com/",
+    "mockup": "legal-portal"
+  },
+  {
+    "id": "social-media-scheduler",
+    "title": "The Social Media Scheduler",
+    "category": "SaaS & Tech",
+    "description": "Social media management and content scheduling SaaS platform website built to showcase automation workflows, publishing calendars, and business growth.",
+    "highlights": [
+      "Conversion-focused SaaS hero & workflow sections",
+      "Clean pricing/feature storytelling & signup CTAs",
+      "Responsive cross-device layout & smooth animations"
+    ],
+    "tags": ["WordPress", "SaaS Landing", "JavaScript", "CSS3"],
+    "liveLink": "https://thesocialmediascheduler.com/",
+    "mockup": "social-saas"
+  }
+]

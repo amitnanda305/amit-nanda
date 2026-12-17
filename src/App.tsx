@@ -1,28 +1,92 @@
-import React from 'react';
-import Header from './components/Header';
+import React, { useEffect, useState } from 'react';
+import About from './components/About';
+import Blog from './components/Blog';
+import BlogPostPage from './components/BlogPostPage';
+import Contact from './components/Contact';
+import Experience from './components/Experience';
 import Footer from './components/Footer';
-import Home from './components/sections/Home';
-import About from './components/sections/About';
-import Skills from './components/sections/Skills';
-import Experience from './components/sections/Experience';
-import Projects from './components/sections/Projects';
-import Contact from './components/sections/Contact';
+import Hero from './components/Hero';
+import Navbar from './components/Navbar';
+import Projects from './components/Projects';
+import ScrollProgress from './components/ScrollProgress';
+import Skills from './components/Skills';
+import TechMarquee from './components/TechMarquee';
+import { BLOG_POSTS } from './data/blogData';
 
-function App() {
+function getSlugFromPath(pathname: string): string | null {
+  const match = pathname.match(/^\/blog\/([^/]+)\/?$/);
+  return match ? decodeURIComponent(match[1]) : null;
+}
+
+const App: React.FC = () => {
+  const [isDark, setIsDark] = useState(false);
+  const [activeSlug, setActiveSlug] = useState<string | null>(() =>
+    getSlugFromPath(window.location.pathname)
+  );
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (isDark) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+  }, [isDark]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setActiveSlug(getSlugFromPath(window.location.pathname));
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  const navigateHomeSection = (sectionId?: string) => {
+    if (activeSlug) {
+      const targetUrl = sectionId && sectionId !== 'home' ? `/#${sectionId}` : '/';
+      window.history.pushState({}, '', targetUrl);
+      setActiveSlug(null);
+      window.setTimeout(() => {
+        if (sectionId && sectionId !== 'home') {
+          document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }, 60);
+    } else if (sectionId) {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const activePost = activeSlug ? BLOG_POSTS.find((p) => p.slug === activeSlug) : undefined;
+
   return (
-    <div className="relative">
-      <Header />
-      <main>
-        <Home />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Contact />
+    <div className="min-h-screen flex flex-col">
+      <ScrollProgress />
+      <Navbar
+        isDark={isDark}
+        onToggleTheme={() => setIsDark((prev) => !prev)}
+        onNavigateSection={navigateHomeSection}
+      />
+      <main className="flex-1">
+        {activePost ? (
+          <BlogPostPage post={activePost} onBackHome={navigateHomeSection} />
+        ) : (
+          <>
+            <Hero />
+            <TechMarquee />
+            <About />
+            <Skills />
+            <Experience />
+            <Projects />
+            <Blog />
+            <Contact />
+          </>
+        )}
       </main>
-      <Footer />
+      <Footer onNavigateSection={navigateHomeSection} />
     </div>
   );
-}
+};
 
 export default App;

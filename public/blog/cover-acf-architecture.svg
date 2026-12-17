@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF5FF"/>
+      <stop offset="50%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FCE7F3"/>
+    </linearGradient>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#6D28D9" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg3)"/>
+  <circle cx="980" cy="140" r="220" fill="#A855F7" fill-opacity="0.14"/>
+  <circle cx="220" cy="510" r="200" fill="#6366F1" fill-opacity="0.14"/>
+
+  <g filter="url(#sh3)">
+    <rect x="130" y="100" width="440" height="430" rx="26" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <text x="168" y="152" font-family="monospace" font-size="13" font-weight="700" fill="#7C3AED">ACF PRO • FIELD GROUPS</text>
+    <text x="168" y="190" font-family="sans-serif" font-size="24" font-weight="800" fill="#0F172A">Custom Post Type Schema</text>
+
+    <rect x="168" y="218" width="364" height="68" rx="16" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="190" y="246" font-family="sans-serif" font-size="14" font-weight="700" fill="#4C1D95">hero_headline (Text)</text>
+    <text x="190" y="268" font-family="monospace" font-size="12" fill="#6D28D9">required • max_length: 70</text>
+
+    <rect x="168" y="302" width="364" height="68" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="190" y="330" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">feature_cards (Repeater)</text>
+    <text x="190" y="352" font-family="monospace" font-size="12" fill="#64748B">icon, title, summary • min: 3</text>
+
+    <rect x="168" y="386" width="364" height="68" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="190" y="414" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">cta_button (Link)</text>
+    <text x="190" y="436" font-family="monospace" font-size="12" fill="#64748B">esc_url() + aria-label safe</text>
+
+    <rect x="168" y="472" width="150" height="32" rx="16" fill="#7C3AED"/>
+    <text x="243" y="493" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Client-Proof CMS</text>
+  </g>
+
+  <!-- Connector Arrow -->
+  <path d="M585 315 H645" stroke="#7C3AED" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/>
+
+  <!-- Right Code Card -->
+  <g filter="url(#sh3)">
+    <rect x="655" y="130" width="420" height="370" rx="26" fill="#0F172A"/>
+    <circle cx="692" cy="166" r="6" fill="#FB7185"/>
+    <circle cx="714" cy="166" r="6" fill="#FBBF24"/>
+    <circle cx="736" cy="166" r="6" fill="#34D399"/>
+    <text x="765" y="170" font-family="monospace" font-size="12" fill="#94A3B8">template-parts/card.php</text>
+    <text x="690" y="220" font-family="monospace" font-size="14" fill="#C084FC">&lt;?php</text>
+    <text x="690" y="252" font-family="monospace" font-size="14" fill="#E2E8F0">$title = get_field('hero_headline');</text>
+    <text x="690" y="284" font-family="monospace" font-size="14" fill="#E2E8F0">$cards = get_field('feature_cards');</text>
+    <text x="690" y="324" font-family="monospace" font-size="14" fill="#38BDF8">if ( $cards ) :</text>
+    <text x="714" y="356" font-family="monospace" font-size="14" fill="#34D399">foreach ( $cards as $item ) :</text>
+    <text x="738" y="388" font-family="monospace" font-size="14" fill="#FDE047">echo esc_html($item['title']);</text>
+    <text x="714" y="420" font-family="monospace" font-size="14" fill="#34D399">endforeach;</text>
+    <text x="690" y="452" font-family="monospace" font-size="14" fill="#38BDF8">endif;</text>
+  </g>
+</svg>
