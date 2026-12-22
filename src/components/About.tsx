@@ -80,11 +80,15 @@ const About: React.FC = () => {
 
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-base sm:text-lg">
                 I&apos;m <strong className="text-slate-900 dark:text-white">Amit Nanda</strong>, a
-                dedicated WordPress Developer based in Ahmedabad, Gujarat, India with{' '}
+                dedicated WordPress Developer serving{' '}
+                <strong className="text-slate-900 dark:text-white">
+                  London &amp; UK businesses and digital agencies
+                </strong>{' '}
+                (with full GMT/BST collaboration hours), bringing{' '}
                 <strong className="text-slate-900 dark:text-white">3+ years</strong> of hands-on
                 industry experience and{' '}
                 <strong className="text-slate-900 dark:text-white">35+ live websites</strong>{' '}
-                shipped for global clients. My career spans Laravel ERP engineering at Shami
+                shipped internationally. My career spans Laravel ERP engineering at Shami
                 Innovation, UI development at CodSoft™, WordPress theme delivery at Cypherox
                 Technologies, an 11-month WordPress &amp; web tenure at Equitysoft Technologies, and
                 building enterprise WordPress platforms at IIH Global.

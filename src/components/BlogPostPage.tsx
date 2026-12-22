@@ -17,9 +17,9 @@ interface BlogPostPageProps {
 }
 
 const DEFAULT_SEO = {
-  title: 'Amit Nanda | WordPress Website Developer in Ahmedabad',
+  title: 'Amit Nanda | WordPress Developer London & UK Businesses',
   description:
-    'Hire Amit Nanda, WordPress Developer in Ahmedabad with 3+ years experience & 35+ websites built. Custom themes, ACF Pro, WooCommerce & SEO-ready sites.',
+    'Hire Amit Nanda, a WordPress Developer serving London & UK businesses with 3+ years experience & 35+ websites. Custom themes, ACF Pro, WooCommerce & SEO.',
   canonical: 'https://amit-nanda.vercel.app/',
 };
 
@@ -177,7 +177,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
           <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
             <p className="text-sm text-slate-600 dark:text-slate-300">
               By <strong className="text-slate-900 dark:text-white">Amit Nanda</strong> • WordPress
-              Developer, Ahmedabad, India
+              Developer (London &amp; UK)
             </p>
             <button
               type="button"

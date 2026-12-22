@@ -43,8 +43,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigateSection }) => {
             </div>
 
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-sm">
-              WordPress Website Developer in Ahmedabad, India with 3+ years of experience and 35+
-              live websites delivered—crafting fast, SEO-ready, mobile-first web experiences.
+              WordPress Developer serving London &amp; UK businesses and agencies with 3+ years of
+              experience and 35+ live websites delivered—fast, SEO-ready, mobile-first builds.
             </p>
 
             <div className="flex items-center gap-2.5 pt-1">
@@ -138,8 +138,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigateSection }) => {
         {/* Bottom Copyright Row */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-slate-500 dark:text-slate-400 text-center sm:text-left">
-            &copy; {new Date().getFullYear()} {PROFILE.name}. WordPress Developer in Ahmedabad,
-            Gujarat, India. All rights reserved.
+            &copy; {new Date().getFullYear()} {PROFILE.name}. WordPress Developer for London &amp;
+            UK Businesses. All rights reserved.
           </p>
 
           <button

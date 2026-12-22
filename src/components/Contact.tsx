@@ -71,8 +71,8 @@ const Contact: React.FC = () => {
         <Reveal>
           <SectionHeading
             eyebrow="Hire & Contact"
-            title="Let's build your next WordPress website"
-            subtitle="Looking for a WordPress Developer in Ahmedabad, India? Reach out to discuss custom themes, ACF builds, or SEO optimization."
+            title="Let's build your next UK WordPress website"
+            subtitle="Looking for a WordPress Developer for your London or UK business? Get in touch for custom themes, ACF Pro builds, WooCommerce, or SEO."
           />
         </Reveal>
 
@@ -159,8 +159,9 @@ const Contact: React.FC = () => {
                 Ready to turn Figma designs into fast, SEO-ready WordPress sites?
               </p>
               <p className="text-sm text-indigo-100 leading-relaxed">
-                Available in Ahmedabad &amp; remotely worldwide for custom WordPress themes, ACF
-                Pro builds, WooCommerce stores, speed optimization, and Laravel web systems.
+                Working on GMT/BST hours for London &amp; UK businesses and digital agencies —
+                custom WordPress themes, ACF Pro builds, WooCommerce stores, speed optimisation,
+                and Laravel web systems.
               </p>
             </div>
           </Reveal>

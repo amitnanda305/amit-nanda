@@ -67,7 +67,7 @@ const Hero: React.FC = () => {
           <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/90 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-sm text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 mx-auto lg:mx-0">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0" />
-              <span>WordPress Developer at IIH Global • Ahmedabad, India</span>
+              <span>WordPress Developer for London &amp; UK Businesses (GMT/BST)</span>
             </div>
 
             <h1
@@ -217,7 +217,7 @@ const Hero: React.FC = () => {
               <div className="z-10 absolute bottom-[10%] w-[80%] h-[90%] flex items-end justify-center rounded-b-full overflow-hidden">
                 <img
                   src={ProfileCutout}
-                  alt="Amit Nanda — WordPress Developer in Ahmedabad, Gujarat, India"
+                  alt="Amit Nanda — WordPress Developer for London & UK Businesses"
                   loading="eager"
                   className="w-full h-[94%] object-contain object-bottom drop-shadow-[0_14px_24px_rgba(30,27,75,0.2)]"
                 />
@@ -268,7 +268,7 @@ const Hero: React.FC = () => {
                     </p>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1 truncate">
                       <MapPin size={10} className="text-violet-500 shrink-0" />
-                      <span>Ahmedabad, Gujarat, India</span>
+                      <span>Serving London &amp; UK (GMT/BST)</span>
                     </p>
                   </div>
                 </div>

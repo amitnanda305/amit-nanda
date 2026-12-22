@@ -42,6 +42,14 @@ slugMatches.forEach((slug, i) => {
       `<link rel="canonical" href="${url}" />`
     )
     .replace(
+      /<link rel="alternate" hreflang="en-GB" href="[^"]*"\s*\/>/,
+      `<link rel="alternate" hreflang="en-GB" href="${url}" />`
+    )
+    .replace(
+      /<link rel="alternate" hreflang="x-default" href="[^"]*"\s*\/>/,
+      `<link rel="alternate" hreflang="x-default" href="${url}" />`
+    )
+    .replace(
       /<meta property="og:type" content="[^"]*"\s*\/>/,
       '<meta property="og:type" content="article" />'
     )

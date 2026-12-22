@@ -53,8 +53,8 @@ export const PROFILE = {
     'WooCommerce & Technical SEO Expert',
   ],
   tagline:
-    'WordPress Website Developer in Ahmedabad, India with 3+ years of experience and 35+ websites built — helping businesses create fast, mobile-first, SEO-ready WordPress & WooCommerce websites.',
-  location: 'Ahmedabad, Gujarat, India',
+    'WordPress Website Developer serving London & UK businesses and digital agencies with 3+ years of experience and 35+ websites built — fast, mobile-first, SEO-ready WordPress & WooCommerce builds with GMT/BST hours.',
+  location: 'Serving London & UK (GMT / BST)',
   email: 'amitnanda305@gmail.com',
   phone: '+91 7043385625',
   github: 'https://github.com/amitnanda305',
