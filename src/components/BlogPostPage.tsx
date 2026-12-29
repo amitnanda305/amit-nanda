@@ -20,6 +20,8 @@ const DEFAULT_SEO = {
   title: 'Amit Nanda | WordPress Developer London & UK Businesses',
   description:
     'Hire Amit Nanda, a WordPress Developer serving London & UK businesses with 3+ years experience & 35+ websites. Custom themes, ACF Pro, WooCommerce & SEO.',
+  keywords:
+    'WordPress Developer London, WordPress Developer UK, Freelance WordPress Developer UK, Hire WordPress Developer London, Custom WordPress Theme Developer UK, ACF Pro Developer UK, WooCommerce Developer London, Figma to WordPress UK, WordPress Agency Partner UK, White Label WordPress Developer UK, Elementor & Gutenberg Developer UK, WordPress Speed Optimisation UK, Technical SEO WordPress Developer, Amit Nanda',
   canonical: 'https://amit-nanda.vercel.app/',
 };
 
@@ -42,15 +44,20 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
 
     const articleUrl = `https://amit-nanda.vercel.app/blog/${post.slug}`;
+    const imageUrl = `https://amit-nanda.vercel.app${post.featuredImage}`;
     document.title = post.seoTitle;
     setMetaTag('name', 'description', post.seoDescription);
+    setMetaTag('name', 'keywords', post.seoKeywords);
     setMetaTag('property', 'og:type', 'article');
     setMetaTag('property', 'og:title', post.seoTitle);
     setMetaTag('property', 'og:description', post.seoDescription);
     setMetaTag('property', 'og:url', articleUrl);
-    setMetaTag('property', 'og:image', `https://amit-nanda.vercel.app${post.featuredImage}`);
+    setMetaTag('property', 'og:image', imageUrl);
+    setMetaTag('property', 'og:image:alt', post.featuredImageAlt);
     setMetaTag('name', 'twitter:title', post.seoTitle);
     setMetaTag('name', 'twitter:description', post.seoDescription);
+    setMetaTag('name', 'twitter:image', imageUrl);
+    setMetaTag('name', 'twitter:image:alt', post.featuredImageAlt);
 
     const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (canonical) canonical.href = articleUrl;
@@ -68,7 +75,10 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
       '@type': 'BlogPosting',
       headline: post.title,
       description: post.seoDescription,
-      image: `https://amit-nanda.vercel.app${post.featuredImage}`,
+      keywords: post.seoKeywords,
+      articleSection: post.category,
+      inLanguage: 'en-GB',
+      image: imageUrl,
       datePublished: post.publishedAt,
       dateModified: post.publishedAt,
       mainEntityOfPage: articleUrl,
@@ -86,6 +96,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
     return () => {
       document.title = DEFAULT_SEO.title;
       setMetaTag('name', 'description', DEFAULT_SEO.description);
+      setMetaTag('name', 'keywords', DEFAULT_SEO.keywords);
       setMetaTag('property', 'og:type', 'website');
       setMetaTag('property', 'og:url', DEFAULT_SEO.canonical);
       const can = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
@@ -194,7 +205,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
         <figure className="rounded-3xl overflow-hidden glass-card border border-slate-200/90 dark:border-white/10 shadow-xl">
           <img
             src={post.featuredImage}
-            alt={post.title}
+            alt={post.featuredImageAlt}
             width={1200}
             height={630}
             className="w-full h-auto object-cover"
@@ -282,7 +293,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
               >
                 <img
                   src={rel.featuredImage}
-                  alt={rel.title}
+                  alt={rel.featuredImageAlt}
                   loading="lazy"
                   className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-500"
                 />

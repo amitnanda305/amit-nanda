@@ -15,7 +15,9 @@ export interface BlogPost {
   title: string;
   seoTitle: string;
   seoDescription: string;
+  seoKeywords: string;
   featuredImage: string;
+  featuredImageAlt: string;
   category: BlogCategory;
   date: string;
   publishedAt: string;
@@ -33,13 +35,76 @@ export interface BlogPost {
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'wp-ai-geo-speculative-loading-2027',
+    slug: 'wordpress-6-9-ai-search-geo-speculative-loading-uk-guide',
+    title: 'WordPress 6.9, AI Search (GEO) & Speculative Loading: What UK Websites Need in 2027',
+    seoTitle: 'WordPress AI, Speculative Loading & GEO SEO | Amit Nanda',
+    seoDescription:
+      'Discover WordPress 6.9 Speculative Loading, INP speed tuning, and Generative Engine Optimization (GEO) to rank UK websites higher on Google & AI search.',
+    seoKeywords:
+      'WordPress 6.9, WordPress AI Integration, Generative Engine Optimization GEO, Answer Engine Optimization AEO, WordPress Speculative Loading, Core Web Vitals INP Optimization, WordPress Developer London, WordPress Developer UK, WooCommerce HPOS Speed, Google AI Overviews SEO, Schema Markup WordPress, Technical SEO UK 2027',
+    featuredImage: '/blog/cover-wp-ai-geo-2027.svg',
+    featuredImageAlt:
+      'WordPress 6.9 AI search GEO optimization, speculative loading speed gauge, and modern block architecture illustration by Amit Nanda',
+    category: 'WordPress Trends',
+    date: 'Dec 29, 2026',
+    publishedAt: '2026-12-29',
+    readTime: '7 min read',
+    featured: true,
+    excerpt:
+      'How native WordPress Speculative Loading, AI connectors, INP performance budgets, and Generative Engine Optimization (GEO) are transforming rankings and conversions for UK websites.',
+    tags: [
+      'WordPress 6.9',
+      'AI Search GEO',
+      'Speculative Loading',
+      'Core Web Vitals INP',
+      'UK SEO',
+    ],
+    sections: [
+      {
+        heading: '1. WordPress Core Shift: Speculative Loading, Command Palette & Collaboration',
+        body: [
+          'Modern WordPress has moved far beyond static brochure sites. Core releases across 6.8 and 6.9 introduced native Speculative Loading (prefetching and prerendering likely next links right in the browser), stronger bcrypt authentication security, the universal Command Palette, Abilities API, and Google Docs-style block Notes for editorial teams.',
+          'For UK businesses and agencies running high-intent service or WooCommerce sites, Speculative Loading alone turns page-to-page navigation into an almost instant experience—reducing perceived wait time on mobile 4G/5G networks without requiring risky third-party scripts.',
+        ],
+      },
+      {
+        heading: '2. Generative Engine Optimization (GEO) & AEO for Google AI Overviews',
+        body: [
+          'Search behaviour heading into 2027 is split between traditional Google UK search results and AI-powered answers (Google AI Overviews, ChatGPT Search, and Perplexity). Ranking today requires Generative Engine Optimization (GEO) alongside clean Technical SEO.',
+          'AI answer engines favour websites that pair clear, answer-first H2/H3 structures with rich, valid JSON-LD structured data (ProfessionalService, Organization, BlogPosting, Product, and FAQPage), verifiable author credentials, and clean en-GB hreflang geo-signals.',
+        ],
+      },
+      {
+        heading: '3. Winning Strict INP Budgets & WooCommerce HPOS Scalability',
+        body: [
+          'Interaction to Next Paint (INP) remains Google’s toughest Core Web Vitals metric. Bloated multipurpose themes packed with unused sliders and heavy jQuery listeners stall main-thread execution on mid-range mobile devices.',
+          'On client builds for London and UK brands, pairing lean custom Gutenberg/ACF Pro blocks with WooCommerce High-Performance Order Storage (HPOS), block-based checkouts, conditional asset loading, and Redis object caching keeps INP under 100ms while raising checkout conversion rates.',
+        ],
+      },
+      {
+        heading: '4. Practical 2027 Action Checklist for UK WordPress Sites',
+        body: [
+          'Audit unused plugins and JavaScript payloads per template, switch legacy shortcodes to clean Gutenberg or ACF blocks, verify descriptive alt attributes and WebP/AVIF hero preloading, and validate every landing page’s JSON-LD schema.',
+          'Finally, structure service and blog pages with concise takeaways, transparent metrics, and regional GBP/GMT-BST context so both human UK buyers and AI search engines trust and cite your brand first.',
+        ],
+      },
+    ],
+    takeaway:
+      'Winning UK search visibility in 2027 combines lean WordPress 6.9+ architecture, instant Speculative Loading + sub-100ms INP, and schema-backed GEO ready for both Google and AI search.',
+  },
+  {
     id: 'wp-block-themes-fse',
     slug: 'wordpress-block-themes-full-site-editing-trends',
     title: 'WordPress Block Themes & Full Site Editing: Why Modern Sites Are Ditching Bloat',
     seoTitle: 'WordPress Block Themes & Full Site Editing | Amit Nanda',
     seoDescription:
       'Learn how WordPress Full Site Editing, Gutenberg block themes, and theme.json deliver faster Core Web Vitals and cleaner SEO than heavy legacy builders.',
+    seoKeywords:
+      'WordPress Block Themes, Full Site Editing FSE, Gutenberg Custom Blocks, theme.json Design System, Fast WordPress Theme UK, Core Web Vitals WordPress',
     featuredImage: '/blog/cover-fse-blocks.svg',
+    featuredImageAlt:
+      'WordPress Full Site Editing Gutenberg block themes and theme.json clean layout diagram',
     category: 'WordPress Trends',
     date: 'Dec 15, 2026',
     publishedAt: '2026-12-15',
@@ -80,7 +145,11 @@ export const BLOG_POSTS: BlogPost[] = [
     seoTitle: 'Score 95+ Core Web Vitals on WordPress | Amit Nanda',
     seoDescription:
       'Step-by-step WordPress speed optimization guide to hit 95+ Core Web Vitals on Elementor and ACF Pro websites by trimming DOM nodes and tuning LCP/INP.',
+    seoKeywords:
+      'WordPress Speed Optimization, Core Web Vitals Elementor, Improve LCP INP CLS WordPress, ACF Pro Performance Tuning, Fast WordPress Developer UK',
     featuredImage: '/blog/cover-cwv-speed.svg',
+    featuredImageAlt:
+      'WordPress Core Web Vitals 95 plus PageSpeed optimization dashboard for Elementor and ACF Pro sites',
     category: 'Performance & SEO',
     date: 'Dec 10, 2026',
     publishedAt: '2026-12-10',
@@ -119,7 +188,11 @@ export const BLOG_POSTS: BlogPost[] = [
     seoTitle: 'ACF Pro & Custom Post Types Architecture | Amit Nanda',
     seoDescription:
       'How to structure scalable WordPress sites with ACF Pro, Custom Post Types, and modular PHP templates so clients update content safely without breaking UI.',
+    seoKeywords:
+      'ACF Pro Developer, WordPress Custom Post Types, Modular PHP WordPress Templates, Enterprise WordPress CMS Architecture, Hire ACF Pro Expert UK',
     featuredImage: '/blog/cover-acf-architecture.svg',
+    featuredImageAlt:
+      'ACF Pro field groups, Custom Post Types, and modular PHP WordPress template architecture illustration',
     category: 'ACF & Architecture',
     date: 'Nov 28, 2026',
     publishedAt: '2026-11-28',
@@ -157,7 +230,11 @@ export const BLOG_POSTS: BlogPost[] = [
     seoTitle: 'WordPress Pre-Launch Technical SEO Guide | Amit Nanda',
     seoDescription:
       'Complete WordPress & WooCommerce pre-launch SEO checklist: 50-60 char titles, meta descriptions, JSON-LD schema, canonicals, sitemaps & clean robots rules.',
+    seoKeywords:
+      'WordPress Technical SEO Checklist, WooCommerce Pre-Launch SEO, WordPress JSON-LD Schema, Canonical URLs XML Sitemap Robots.txt, SEO Website Developer London',
     featuredImage: '/blog/cover-technical-seo.svg',
+    featuredImageAlt:
+      'Pre-launch Technical SEO checklist showing JSON-LD schema, canonicals, XML sitemap, and WordPress indexing rules',
     category: 'Technical SEO',
     date: 'Nov 18, 2026',
     publishedAt: '2026-11-18',

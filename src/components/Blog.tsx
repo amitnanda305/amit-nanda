@@ -59,7 +59,7 @@ const Blog: React.FC = () => {
                 >
                   <img
                     src={post.featuredImage}
-                    alt={post.title}
+                    alt={post.featuredImageAlt}
                     width={1200}
                     height={630}
                     loading="lazy"
