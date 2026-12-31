@@ -19,10 +19,14 @@ function getSlugFromPath(pathname: string): string | null {
   return match ? decodeURIComponent(match[1]) : null;
 }
 
-const App: React.FC = () => {
+interface AppProps {
+  initialPath?: string;
+}
+
+const App: React.FC<AppProps> = ({ initialPath }) => {
   const [isDark, setIsDark] = useState(false);
   const [activeSlug, setActiveSlug] = useState<string | null>(() =>
-    getSlugFromPath(window.location.pathname)
+    getSlugFromPath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/'))
   );
 
   useEffect(() => {

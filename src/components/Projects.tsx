@@ -15,7 +15,6 @@ const PROJECT_FILTERS: Array<'All' | ProjectCategory> = [
 
 const Projects: React.FC = () => {
   const [projects, setProjects] = useState<ProjectItem[]>([]);
-  const [loaded, setLoaded] = useState(false);
   const [filter, setFilter] = useState<'All' | ProjectCategory>('All');
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
 
@@ -32,9 +31,6 @@ const Projects: React.FC = () => {
       })
       .catch(() => {
         // Crawlers blocked by robots.txt Disallow: /data/ see the generic WordPress summary fallback
-      })
-      .finally(() => {
-        if (active) setLoaded(true);
       });
 
     return () => {
@@ -164,21 +160,19 @@ const Projects: React.FC = () => {
             </div>
           </>
         ) : (
-          loaded && (
-            <div className="glass-card rounded-3xl p-8 text-center max-w-2xl mx-auto space-y-3">
-              <div className="w-11 h-11 rounded-2xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 flex items-center justify-center mx-auto">
-                <Lock size={20} />
-              </div>
-              <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
-                35+ Custom WordPress &amp; WooCommerce Websites Delivered
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Across SaaS marketing platforms, B2B product catalogs, local service websites, and
-                healthcare portals—contact me directly to request a tailored walkthrough of live
-                client work.
-              </p>
+          <div className="glass-card rounded-3xl p-8 text-center max-w-2xl mx-auto space-y-3">
+            <div className="w-11 h-11 rounded-2xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 flex items-center justify-center mx-auto">
+              <Lock size={20} />
             </div>
-          )
+            <h3 className="font-display text-xl font-bold text-slate-900 dark:text-white">
+              35+ Custom WordPress &amp; WooCommerce Websites Delivered
+            </h3>
+            <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Across SaaS marketing platforms, B2B product catalogs, local service websites, and
+              healthcare portals—contact me directly to request a tailored walkthrough of live
+              client work.
+            </p>
+          </div>
         )}
       </div>
 

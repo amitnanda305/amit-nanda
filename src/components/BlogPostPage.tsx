@@ -294,6 +294,8 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onBackHome }) => {
                 <img
                   src={rel.featuredImage}
                   alt={rel.featuredImageAlt}
+                  width={1200}
+                  height={630}
                   loading="lazy"
                   className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-500"
                 />

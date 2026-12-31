@@ -38,6 +38,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigateSection }) => {
               <img
                 src={BrandLogo}
                 alt="Amit Nanda — WordPress Developer"
+                width={185}
+                height={32}
                 className="h-8 w-auto object-contain"
               />
             </div>

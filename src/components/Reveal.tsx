@@ -9,7 +9,7 @@ interface RevealProps {
 /** Smoothly reveals children with an ease-out-expo curve when entering the viewport. */
 const Reveal: React.FC<RevealProps> = ({ children, className = '', delayMs = 0 }) => {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
     const node = ref.current;

@@ -70,6 +70,8 @@ const Navbar: React.FC<NavbarProps> = ({ isDark, onToggleTheme, onNavigateSectio
             <img
               src={BrandLogo}
               alt="Amit Nanda — WordPress Developer"
+              width={185}
+              height={32}
               className="h-8 sm:h-9 w-auto object-contain"
             />
           </a>

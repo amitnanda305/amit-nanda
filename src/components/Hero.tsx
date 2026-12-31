@@ -218,6 +218,8 @@ const Hero: React.FC = () => {
                 <img
                   src={ProfileCutout}
                   alt="Amit Nanda — WordPress Developer for London & UK Businesses"
+                  width={420}
+                  height={412}
                   loading="eager"
                   className="w-full h-[94%] object-contain object-bottom drop-shadow-[0_14px_24px_rgba(30,27,75,0.2)]"
                 />
