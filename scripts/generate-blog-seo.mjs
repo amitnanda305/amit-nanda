@@ -10,8 +10,16 @@ const blogSource = fs.readFileSync(path.resolve('src/data/blogData.ts'), 'utf8')
 const ssrEntryUrl = pathToFileURL(path.join(ssrDir, 'entry-server.js')).href;
 const { render } = await import(ssrEntryUrl);
 
+const distAssets = fs.readdirSync(path.join(distDir, 'assets'));
+const logoAsset = distAssets.find((f) => /^logo-.*\.(png|webp|svg)$/.test(f));
+const profileAsset = distAssets.find((f) => /^profile-cutout-.*\.(png|webp)$/.test(f));
+const ssrAssets = {
+  logoUrl: logoAsset ? `/assets/${logoAsset}` : '/favicon.png',
+  profileUrl: profileAsset ? `/assets/${profileAsset}` : '/og-cover.png',
+};
+
 // 1. Pre-render the homepage HTML directly into dist/index.html for SEO tools & crawlers
-const homeAppHtml = render('/');
+const homeAppHtml = render('/', ssrAssets);
 const preRenderedHomeHtml = baseHtml.replace(
   '<div id="root"></div>',
   () => `<div id="root">${homeAppHtml}</div>`
@@ -44,7 +52,7 @@ slugMatches.forEach((slug, i) => {
   const routePath = `/blog/${slug}`;
   const url = `https://amit-nanda.vercel.app${routePath}`;
 
-  const postAppHtml = render(routePath);
+  const postAppHtml = render(routePath, ssrAssets);
 
   const schema = JSON.stringify({
     '@context': 'https://schema.org',
